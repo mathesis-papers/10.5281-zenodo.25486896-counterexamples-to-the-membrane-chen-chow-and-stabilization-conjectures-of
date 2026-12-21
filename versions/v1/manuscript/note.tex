@@ -1,0 +1,301 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Counterexamples to the membrane Chen--Chow and stabilization conjectures of Am\'endola, Riffo and Schmitz},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Membrane signatures and two-parameter shuffles; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Counterexamples to the membrane Chen--Chow and stabilization conjectures of Am\'endola, Riffo and Schmitz}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore;\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We refute the printed membrane Chen--Chow and stabilization conjectures
+of Am\'endola, Riffo and Schmitz (arXiv:2610.16724v1, Conjectures 6.10
+and 6.8, pp.~32 and 31) by tracking a block inverse in the shuffle product.
+At every cutoff $k\ge4$ a normalized rational array satisfies the printed
+equations but violates an integral identity. From degree five on, a
+linear form vanishes on the printed universal variety and separates it
+from an explicit membrane signature. Realization for the corrected
+equations is a separate question.
+\end{abstract}
+
+\section{Which column follows a row?}
+Write $\Sigma_r$ for the permutations of $r$ slots. In \cite[Conjecture
+6.10, p.~32]{source}, Am\'endola, Riffo and Schmitz state the following.
+\begin{quote}
+\raggedright
+``For every sequence $s\in\bigoplus_{\ell=0}^{k}\bigoplus_{\nu\in\Sigma_\ell}
+(\mathbb R^d)^{\otimes\ell}$ with entries satisfying the two-parameter
+shuffle identity (Theorem 2.10) there is a piecewise bilinear membrane
+such that its $k$-truncated signature coincides with $s$.''
+\end{quote}
+The implication fails even with empty coordinate one. At cutoff four
+we can take the first three levels from a membrane and the last from
+its transpose.
+
+A piecewise bilinear membrane $X:[0,1]^2\to\mathbb R^d$ has components
+that are biaffine on the closed cells of a finite uniform rectangular grid \cite[p.~20]{source}.
+For $r\geq 1$ let $\Delta_r=\{0\leq s_1\leq\cdots\leq s_r\leq1\}$.
+For a word $w$ of length $r$ over $\{1,\ldots,d\}$ and a permutation
+$\tau$ of $\{1,\ldots,r\}$, Definition~1.1 of \cite{source} gives the
+coordinate
+\[
+  S_X(w,\tau)=\int_{\Delta_r\times\Delta_r}
+     \prod_{j=1}^r f_{w_j}(s_j,t_{\tau(j)})\,ds\,dt,
+  \qquad f_i=\partial_s\partial_t X_i.
+\]
+The mixed partials are constant on the open cells. Assigning them zero on
+grid lines does not change the integrals: the preimage of any grid line
+under $(s,t)\mapsto(s_j,t_{\tau(j)})$ lies in a coordinate hyperplane.
+The degree-zero coordinate is $1$.
+
+Write $A(w,\tau)$ for an array coordinate, and $e$ for the degree-zero
+index. If $u,v$ have lengths $m,n$ and $\alpha,\beta$ are permutations
+of their slots, let $B=\alpha\oplus\beta$ be their block sum, acting
+as $\alpha$ on the first $m$ indices and as $\beta$, shifted by $m$,
+on the last $n$. Write $\operatorname{Sh}(m,n)$ for the permutations
+increasing within each of those two blocks. Composition is right to left.
+For $m,n>0$, Definition~2.6 and Theorem~2.10 of \cite{source}
+give the printed equation
+\begin{equation}\label{eq:printed}
+A(u,\alpha)A(v,\beta)=
+\sum_{\pi,\lambda\in\operatorname{Sh}(m,n)}
+ A((uv)\circ\pi^{-1},\lambda B^{-1}\pi^{-1}).
+\end{equation}
+Here $uv$ is concatenation and the sum counts repeated terms. If either
+input is empty, the right side is the nonempty coordinate (or $A(e)$
+for two empty inputs). Through degree $k$ the equations have $m+n\le k$.
+
+For indices $x=(u,\alpha),y=(v,\beta)$ write $x\circledast y$ for
+the formal sum of indices on the right of \eqref{eq:printed} and $x*y$
+for its analogue with $B$ in place of $B^{-1}$. Both products extend
+bilinearly with unit $e$, and arrays act linearly on sums.
+Riffo's comparison \cite[lines 21--40]{riffo} varies the block inverse
+with rightmost factor $\pi$ in the rank. Here that factor is $\pi^{-1}$.
+
+\paragraph{Integral shuffle.}
+For every piecewise bilinear membrane $X$ and every pair of indices,
+\begin{equation}\label{real}
+ S_X(x)S_X(y)=S_X(x*y).
+\end{equation}
+Diehl et al.\ \cite[Def.~4.13 and Prop.~4.30]{die} treat the smooth
+two-dimensional signature. Independent axis shuffles also occur for
+mapping space signatures in \cite[Thm.~1]{giu}. The product $*$ is the
+matrix shuffle of \cite[Def.~2.1]{tap} on matrices with letter $w_j$
+at $(j,\tau(j))$, using the block diagonal operation of \cite[Def.~2.1]{ds}.
+
+\begin{proof}
+The unit case is immediate. For positive lengths, by Fubini, the product of the two coordinates is an integral over two
+independently ordered blocks of $s$ variables and two independently
+ordered blocks of $t$ variables. All integrands are bounded and
+measurable. On each axis, after discarding the null sets of ties, sorting
+the combined list partitions the domain into the chambers indexed by the
+order-preserving placements of the two blocks. For placements $\pi$ and
+$\lambda$, old row $j$ moves to $\pi(j)$ and its old partner column $B(j)$
+moves to $\lambda(B(j))$. Thus in the sorted coordinates the word is
+$(uv)\circ\pi^{-1}$ and the partner column of new row $i$ is
+$\lambda B\pi^{-1}(i)$. The sorting on each chamber is a coordinate
+permutation with Jacobian of absolute value one, and maps the chamber
+onto the product of two strictly ordered simplices up to null boundary
+sets. Summing their integrals gives the asserted relation.
+\end{proof}
+
+When $m+n\leq3$ and both inputs have positive length, $B=B^{-1}$, so the
+two formulas agree. At degree four one block can first carry a three-cycle.
+
+\section{Three occupied cells}
+Use just the first letter, suppressing the constant word in the notation.
+All other coordinates vanish, which respects both products since
+shuffles preserve letters. Write $a=1$, $b=231$, $c=312$ for ranks in
+one-line notation. On the three-by-three grid take $f_1=9$ on the cells
+$(i,b(i))$ and zero elsewhere, with all other components zero. This is
+the permutation construction of \cite[\S4.2]{fm}, scaled to mass three.
+Integrating from the origin in both variables gives a continuous piecewise
+bilinear membrane $X$. Write $S=S_X$. Transposing the two axes gives a
+signature $T(\tau)=S(\tau^{-1})$ by exchanging integration variables
+and reordering the identical letters.
+
+We have $S(a)=3$ and
+\[
+ S(b)=19/12,\qquad S(c)=7/12 .
+\]
+Indeed, a choice of row counts $n_1,n_2,n_3$ contributes
+$\prod_i(n_i!)^{-2}$ if assigning row $j$ to column $\tau(j)$ gives
+nondecreasing strip numbers in column order, and zero otherwise. Both axes supply ordered volumes
+within each strip, with the powers of $1/3$ cancelled by the density.
+Using just one cell gives $3/36$ for either rank. With two cells, only
+a descending pair can give either cycle. Each of the two descending
+pairs gives $b$ by doubling its first cell and $c$ by doubling its second,
+contributing $1/4$ each time. Using all three cells gives one more unit
+for $b$ alone.
+
+Thus $S(a)S(b)=19/4$ but $S(a\circledast b)=S(a*c)=7/4$,
+refuting the printed Theorem~2.10. Conversely, form $A$ from $S$
+through degree three and $T$ in degree four. Through degree three
+the products agree. At total degree four with positive inputs,
+$T(x\circledast y)=S(x)S(y)$ by \eqref{real} applied to the
+inverse ranks. Hence all printed equations hold, including the unit
+cases, yet
+\[
+ A(a)A(b)=19/4,\qquad A(a*b)=T(a)T(b)=7/4 .
+\]
+No membrane can have this truncation.
+
+\section{An obstruction at every cutoff}
+\begin{theorem}
+For every dimension $d\ge2$ and cutoff $k\ge4$ there is a rational
+array indexed by words on $d$ letters and permutations of their positions
+through length $k$, with empty coordinate one, satisfying all shuffle
+equations of \cite[Def.~2.6, Thm.~2.10]{source} through that length,
+which is not the truncated signature of any piecewise bilinear membrane.
+\end{theorem}
+\begin{proof}
+Again use one letter. On rank sums write $I\tau=\tau^{-1}$ and extend
+linearly. Then $x\circledast y=Ix*Iy$ in positive degrees. We identify
+an array with its coefficient vector in the permutation basis.
+For a permutation $p$ of $r$ slots define
+\[
+ Dp=\sum_{J\subseteq\{1,\ldots,r\}}
+ \operatorname{pat}(p|_J)\otimes\operatorname{pat}(p|_{J^c}),
+\]
+where the pattern replaces values by their relative ranks in increasing
+slot order, with empty pattern $e$. This is dual to $*$, the scalar
+graphical shuffle (compare \cite[Prop.~17]{fm} with factorial scaling).
+Indeed, choosing the first block's rows $J$ determines both placements
+since its columns are $p(J)$. Thus the printed condition on the
+degree vectors $A_r$ is precisely
+\begin{equation}\label{split}
+ (DA_{m+n})_{m,n}=IA_m\otimes IA_n\qquad(m,n>0,\ m+n\le k),
+\end{equation}
+where the subscript selects the indicated pair of lengths.
+
+Write juxtaposition for block sum, extended bilinearly. Then $D(pq)=
+(Dp)(Dq)$ with componentwise multiplication, since subsets split
+independently across blocks. Call $P$ primitive if
+$DP=e\otimes P+P\otimes e$. Define
+\[
+ P_3=b-c,\qquad P_{r+1}=aP_r-P_ra.
+\]
+Both $a$ and $P_3$ are primitive. For the latter, each cycle has one
+increasing and two decreasing pairs. The recursion preserves primitivity
+because the mixed terms cancel. Also $IP_r=-P_r$ since inversion
+preserves block sums. The coefficient of $a^{r-3}b$ stays one, since
+this pattern never ends in a singleton block.
+
+Set $E_j=a^j/j!$ with $a^0=e$. Then
+$DE_j=\sum_{i=0}^j E_i\otimes E_{j-i}$ by subset counting.
+Take $A_j=E_j$ except for
+\[
+ A_{k-1}=E_{k-1}+P_{k-1},\qquad
+ A_k=E_k-aP_{k-1}.
+\]
+Primitivity leaves all positive splits below $k$ unchanged. At $k$
+the two extra terms are $-a\otimes P_{k-1}$ and
+$-P_{k-1}\otimes a$, exactly as required by \eqref{split}.
+The integral equation would require the opposite signs, impossible
+since $P_{k-1}\ne0$. This proves the claim.
+\end{proof}
+
+\section{The highest level}
+Conjecture~6.8 of \cite[p.~31]{source} states that
+``The grid (21) stabilizes in the $k$-level universal variety'' for
+$k\ge3$. It asserts equality of that variety with both limiting
+polynomial and piecewise bilinear signature varieties, with attainment
+at the stated square grid size.
+
+\begin{corollary}
+For every $d\ge2$ and $k\ge5$, the complex zero set of the printed
+shuffle ideal eliminated to degree $k$ excludes a degree-$k$ signature
+of a three-by-three piecewise bilinear membrane in dimension $d$.
+The printed product of \cite[Def.~2.6]{source} is nonassociative.
+\end{corollary}
+\begin{proof}
+Write $G$ for the ideal generated by the printed equations through $k$
+in the complex coordinate ring of arrays, so the universal ideal is
+its intersection with the degree-$k$ coordinate ring \cite[(13)]{source}.
+For any formal sum $z$ write $A(z)$ for the corresponding linear form.
+In the one-letter subspace $I(x*y)=Ix*Iy$ by exchanging the placements.
+Also $*$ is associative since either bracketing enumerates the same
+placements of three ordered blocks on each axis, each with a unique
+intermediate placement. Hence
+\[
+ H=(a\circledast a)\circledast b-a\circledast(a\circledast b)
+   =a*a*(c-b).
+\]
+Modulo $G$, both bracketings evaluate to $A(a)^2 A(b)$, so $A(H)$
+belongs to the universal ideal at level five. But the membrane of
+Section~2 gives $S(H)=9(S(c)-S(b))=-9$. This disproves associativity
+and thus the algebra assertions of \cite[Thm.~2.8 and Cor.~2.9]{source}.
+For higher levels replace $H$ successively by $a\circledast H$.
+At each step the form remains in $G$ by the printed equations.
+Since $IH=-H$ and $a\circledast H=-a*H$, each step preserves
+antisymmetry and multiplies the value on $S$ by $-3$. Refining the
+grid by any integer factor preserves the example, so stabilization
+as printed fails.
+\end{proof}
+
+There is also a failure of primeness in \cite[Prop.~4.2]{source}.
+At cutoff five the same identity gives $A(a)^2 A(b-c)=0$ modulo $G$,
+since $H=(a\circledast a)\circledast(b-c)$.
+Neither factor vanishes identically. The arrays $E_j$ have $A(a)=1$,
+and taking $A_0=e$, $A_3=P_3$ and all other levels zero satisfies
+\eqref{split} through five with $A(b-c)=2$. Hence the printed locus is
+reducible. These obstructions leave the degree-two dimension problem
+\cite[Conj.~5.10]{source} and the corresponding questions for $*$ undecided.
+
+\paragraph{Proof coverage.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/da3f5fa65d39f1983219ff42887451435b1002e4/D5/S3/Analytic/MembraneSignatures/AmendolaRiffoSchmitzRefutation.lean}{pinned Lean file},
+\texttt{refute\_conjecture\_6\_10\_v1} proves the negation of the printed
+claim using the dimension-two table reproduced by the construction of
+Section~2, and \texttt{genuineForMembrane} proves \eqref{real} in
+bidegree $(1,3)$. The accompanying \texttt{verify.py} matches the table
+to the cell formula, checks the printed equations through four and
+evaluates both bracketings at five. The general shuffle proof, the
+construction at arbitrary cutoff and the conclusions about ideals
+are written arguments.
+
+\newpage
+\begin{thebibliography}{9}
+\bibitem{source} C.~Am\'endola, G.~Riffo and L.~Schmitz,
+\emph{Universal Varieties for Signatures of Membranes},
+\href{https://arxiv.org/abs/2610.16724v1}{arXiv:2610.16724v1} (2026).
+\bibitem{die} J.~Diehl, K.~Ebrahimi-Fard, F.~N.~Harang and S.~Tindel,
+\emph{On the signature of an image},
+\href{https://arxiv.org/abs/2403.00130v1}{arXiv:2403.00130v1} (2024).
+\bibitem{ds} J.~Diehl and L.~Schmitz,
+\emph{Two-parameter sums signatures and corresponding quasisymmetric functions},
+\href{https://arxiv.org/abs/2210.14247v3}{arXiv:2210.14247v3} (2024).
+\bibitem{fm} V.~F\'eray, P.-L.~M\'eliot and A.~Nikeghbali,
+\emph{Graphons, permutons and the Thoma simplex: three mod-Gaussian moduli spaces},
+\href{https://arxiv.org/abs/1712.06841v2}{arXiv:1712.06841v2} (2018).
+\bibitem{giu} C.~Giusti, D.~Lee, V.~Nanda and H.~Oberhauser,
+\emph{A Topological Approach to Mapping Space Signatures},
+\href{https://arxiv.org/abs/2202.00491v1}{arXiv:2202.00491v1} (2022).
+\bibitem{riffo} G.~Riffo,
+\href{https://github.com/leonardSchmitz/SignatureTensors.jl/blob/80882cacf818d1372e481c2132d3aa5f0b9e4386/examples/Universal_varities_for_Signatures_of_Membranes/shuffle_verf.jl}{\texttt{shuffle\_verf.jl}},
+SignatureTensors.jl (24 September 2026).
+\bibitem{tap} L.~Schmitz and N.~Tapia,
+\emph{Free generators and Hoffman's isomorphism for the two-parameter shuffle algebra},
+\href{https://arxiv.org/abs/2401.06691v1}{arXiv:2401.06691v1} (2024).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

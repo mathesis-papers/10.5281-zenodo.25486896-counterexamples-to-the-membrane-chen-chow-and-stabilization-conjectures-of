@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 78492,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "051ba9cb0279e063662fd65f50871519906cdfbde65a5cdc5b31bebbb5b2a721",
+      "sha256": "051ba9cb0279e063662fd65f50871519906cdfbde65a5cdc5b31bebbb5b2a721"
+    },
+    "source": {
+      "bytes": 9983,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "47c80313f31c410bfb9e796d8253c5ef8b6ce11e4d398be4e2ebe38e902df4cb",
+      "sha256": "47c80313f31c410bfb9e796d8253c5ef8b6ce11e4d398be4e2ebe38e902df4cb"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We refute the printed membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz (arXiv:2610.16724v1, Conjectures 6.10 and 6.8, pp. 32 and 31) by tracking a block inverse in the shuffle product. At every cutoff k ≥ 4 a normalized rational array satisfies the printed equations but violates an integral identity. From degree five on, a linear form vanishes on the printed universal variety and separates it from an explicit membrane signature. Realization for the corrected equations is a separate question.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "da3f5fa65d39f1983219ff42887451435b1002e4",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/da3f5fa65d39f1983219ff42887451435b1002e4/D5/S3/Analytic/MembraneSignatures/AmendolaRiffoSchmitzRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 78492,
+      "sha256": "051ba9cb0279e063662fd65f50871519906cdfbde65a5cdc5b31bebbb5b2a721",
+      "url": "/api/v1/collected-papers/amendola-riffo-schmitz-2026-membrane-chen-chow/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-21T11:39:40.710971138Z",
+    "record": "amendola-riffo-schmitz-2026-membrane-chen-chow",
+    "repository_name": "10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of",
+    "source": {
+      "bytes": 9983,
+      "sha256": "47c80313f31c410bfb9e796d8253c5ef8b6ce11e4d398be4e2ebe38e902df4cb",
+      "url": "/api/v1/collected-papers/amendola-riffo-schmitz-2026-membrane-chen-chow/files/source?version=1"
+    },
+    "title": "Counterexamples to the membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-21T11:39:40.710971138Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "amendola-riffo-schmitz-2026-membrane-chen-chow"
+  }
+}

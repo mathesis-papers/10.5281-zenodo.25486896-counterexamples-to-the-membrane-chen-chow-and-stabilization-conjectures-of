@@ -1,0 +1,78 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:amendola-riffo-schmitz-2026-membrane-chen-chow:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "da3f5fa65d39f1983219ff42887451435b1002e4",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/da3f5fa65d39f1983219ff42887451435b1002e4/D5/S3/Analytic/MembraneSignatures/AmendolaRiffoSchmitzRefutation.lean"
+      },
+      "lineage": "collected:amendola-riffo-schmitz-2026-membrane-chen-chow:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "amendola-riffo-schmitz-2026-membrane-chen-chow",
+      "scope": "in_scope",
+      "statement": "For every dimension $d\\ge2$ and cutoff $k\\ge4$ there is a rational\narray indexed by words on $d$ letters and permutations of their positions\nthrough length $k$, with empty coordinate one, satisfying all shuffle\nequations of \\cite[Def.~2.6, Thm.~2.10]{source} through that length,\nwhich is not the truncated signature of any piecewise bilinear membrane.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz",
+      "toolchain": null,
+      "version": 1,
+      "work": "amendola-riffo-schmitz-2026-membrane-chen-chow"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:amendola-riffo-schmitz-2026-membrane-chen-chow:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "da3f5fa65d39f1983219ff42887451435b1002e4",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/da3f5fa65d39f1983219ff42887451435b1002e4/D5/S3/Analytic/MembraneSignatures/AmendolaRiffoSchmitzRefutation.lean"
+      },
+      "lineage": "collected:amendola-riffo-schmitz-2026-membrane-chen-chow:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "amendola-riffo-schmitz-2026-membrane-chen-chow",
+      "scope": "in_scope",
+      "statement": "For every $d\\ge2$ and $k\\ge5$, the complex zero set of the printed\nshuffle ideal eliminated to degree $k$ excludes a degree-$k$ signature\nof a three-by-three piecewise bilinear membrane in dimension $d$.\nThe printed product of \\cite[Def.~2.6]{source} is nonassociative.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counterexamples to the membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz",
+      "toolchain": null,
+      "version": 1,
+      "work": "amendola-riffo-schmitz-2026-membrane-chen-chow"
+    }
+  ]
+}

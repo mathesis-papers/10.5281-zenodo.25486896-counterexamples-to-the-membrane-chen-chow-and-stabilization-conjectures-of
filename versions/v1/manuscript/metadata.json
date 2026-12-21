@@ -1,0 +1,23 @@
+{
+  "id": "amendola-riffo-schmitz-2026-membrane-chen-chow",
+  "revision": 1,
+  "problem_ids": [
+    "amendola-riffo-schmitz-2026-membrane-chen-chow"
+  ],
+  "topic": "The printed Chen–Chow conjecture for membrane signatures",
+  "title": "Counterexamples to the membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We refute the printed membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz (arXiv:2610.16724v1, Conjectures 6.10 and 6.8, pp. 32 and 31) by tracking a block inverse in the shuffle product. At every cutoff k ≥ 4 a normalized rational array satisfies the printed equations but violates an integral identity. From degree five on, a linear form vanishes on the printed universal variety and separates it from an explicit membrane signature. Realization for the corrected equations is a separate question.",
+  "summary": "For d ≥ 2 the printed membrane equations admit nonrealizable normalized rational arrays at every cutoff k ≥ 4. At k ≥ 5 the printed universal variety excludes a three-by-three membrane signature.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/da3f5fa65d39f1983219ff42887451435b1002e4/D5/S3/Analytic/MembraneSignatures/AmendolaRiffoSchmitzRefutation.lean"
+}
