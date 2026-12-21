@@ -1,6 +1,9 @@
 {
-  "doi": null,
-  "reading": {},
+  "doi": "10.5281/zenodo.25486897",
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.25486896-counterexamples-to-the-membrane-chen-chow-and-stabilization-conjectures-of/",

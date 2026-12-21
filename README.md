@@ -5,13 +5,15 @@
 We refute the printed membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz (arXiv:2610.16724v1, Conjectures 6.10 and 6.8, pp. 32 and 31) by tracking a block inverse in the shuffle product. At every cutoff k ≥ 4 a normalized rational array satisfies the printed equations but violates an integral identity. From degree five on, a linear form vanishes on the printed universal variety and separates it from an explicit membrane signature. Realization for the corrected equations is a separate question.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25486897](https://doi.org/10.5281/zenodo.25486897)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25486896](https://doi.org/10.5281/zenodo.25486896)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [amendola-riffo-schmitz-2026-membrane-chen-chow](https://mathesis-omega-research.apps.chrono-ai.fun/papers/amendola-riffo-schmitz-2026-membrane-chen-chow?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Counterexamples to the membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/amendola-riffo-schmitz-2026-membrane-chen-chow?version=1
+Haobo Ma, Wenlin Zhang (2026). Counterexamples to the membrane Chen–Chow and stabilization conjectures of Améndola, Riffo and Schmitz. Mathesis, version 1. https://doi.org/10.5281/zenodo.25486897
 
 ## Statement progress
 
